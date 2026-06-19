@@ -1,13 +1,13 @@
 # first-pr-demo
 
-A simple demostration repository for learning the GitHub Pull Request workflow.
+A simple demonstration repository for learning the GitHub Pull Request workflow.
 
-## Getting Startted
+## Getting Started
 
-1. Clone this repositry
+1. Clone this repository
 2. Make your changes on a new branch
-3. Open a pull request to share you work
+3. Open a pull request to share your work
 
-## Contribuiting
+## Contributing
 
-All contributions are welcome! Please open an issue before submiting a large change.
+All contributions are welcome! Please open an issue before submitting a large change.
